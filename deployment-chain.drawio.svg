@@ -31,21 +31,22 @@
      inkscape:cy="262.05985"
      inkscape:window-width="2973"
      inkscape:window-height="2137"
-     inkscape:window-x="2897"
+     inkscape:window-x="3768"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg202" />
   <defs
      id="defs2" />
   <rect
-     x="0"
-     y="401"
-     width="233"
-     height="115"
+     x="0.040979419"
+     y="401.04099"
+     width="272.95245"
+     height="114.91804"
      fill="#e1d5e7"
      stroke="#9673a6"
      pointer-events="all"
-     id="rect4" />
+     id="rect4"
+     style="stroke-width:1.08196" />
   <rect
      x="123.54767"
      y="408"
@@ -56,32 +57,34 @@
      pointer-events="all"
      id="rect10" />
   <text
-     x="178.04767"
-     y="428"
+     x="192.88101"
+     y="426.1355"
      fill="light-dark(#000000, #ffffff)"
      font-family="Helvetica"
      font-size="17px"
      text-anchor="middle"
      font-style="italic"
-     id="text14">Azure rg_clim...</text>
+     id="text14">Azure rg_climate2</text>
   <rect
-     x="0.047669411"
-     y="207"
-     width="233"
-     height="184"
+     x="0.088305786"
+     y="207.04063"
+     width="272.5325"
+     height="183.91873"
      fill="#fad9d5"
      stroke="#ae4132"
      pointer-events="all"
-     id="rect24" />
+     id="rect24"
+     style="stroke-width:1.08127" />
   <rect
-     x="0.047669411"
-     y="0"
-     width="233"
-     height="197"
+     x="0.086640172"
+     y="0.038970765"
+     width="270.84335"
+     height="196.92206"
      fill="#d5e8d4"
      stroke="#82b366"
      pointer-events="all"
-     id="rect30" />
+     id="rect30"
+     style="stroke-width:1.07794" />
   <rect
      x="20.047668"
      y="38"
@@ -172,7 +175,7 @@
        sodipodi:role="line"
        id="tspan375"
        x="115.04767"
-       y="282">build action, li...</tspan></text>
+       y="282">build action</tspan></text>
   <rect
      x="20.047668"
      y="330"
@@ -185,13 +188,21 @@
      pointer-events="all"
      id="rect86" />
   <text
-     x="115.04767"
-     y="361"
+     x="116.21253"
+     y="350.67249"
      fill="light-dark(#000000, #ffffff)"
      font-family="'Lucida Console'"
      font-size="16px"
      text-anchor="middle"
-     id="text90">githubdeploy actionp, li...</text>
+     id="text90"><tspan
+       sodipodi:role="line"
+       id="tspan605"
+       x="116.21253"
+       y="350.67249">github</tspan><tspan
+       sodipodi:role="line"
+       id="tspan607"
+       x="116.21253"
+       y="370.67249">deploy action</tspan></text>
   <rect
      x="258.04767"
      y="38"
@@ -202,12 +213,13 @@
      pointer-events="all"
      id="rect100" />
   <text
-     x="260.04767"
-     y="57"
+     x="278.28925"
+     y="27.119352"
      fill="light-dark(#000000, #ffffff)"
      font-family="Helvetica"
      font-size="12px"
-     id="text104">Deployment Overview...</text>
+     id="text104"
+     style="font-size:18px">Deployment Overview</text>
   <rect
      x="20.047668"
      y="455"
@@ -226,7 +238,7 @@
      font-family="'Lucida Console'"
      font-size="16px"
      text-anchor="middle"
-     id="text118">Azure deploy...</text>
+     id="text118">Azure deployment</text>
   <path
      d="m 115.04767,88 v 38.63"
      fill="none"
