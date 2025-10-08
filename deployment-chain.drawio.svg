@@ -3,9 +3,9 @@
 
 <svg
    version="1.1"
-   width="464.54767"
-   height="517"
-   viewBox="-0.5 -0.5 464.54767 517"
+   width="558.21082"
+   height="543.86029"
+   viewBox="-0.5 -0.5 558.21081 543.86029"
    content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0&quot; scale=&quot;1&quot; border=&quot;0&quot; version=&quot;28.2.5&quot;&gt;   &lt;diagram name=&quot;Page-1&quot; id=&quot;7k7YKxGChHlq2GATxw8G&quot;&gt;     &lt;mxGraphModel dx=&quot;1117&quot; dy=&quot;1049&quot; grid=&quot;0&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;0&quot; pageScale=&quot;1&quot; pageWidth=&quot;850&quot; pageHeight=&quot;1100&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;       &lt;root&gt;         &lt;mxCell id=&quot;0&quot; /&gt;         &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-13&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;align=right;strokeColor=#9673a6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-169.5&quot; y=&quot;154&quot; width=&quot;233&quot; height=&quot;115&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-14&quot; value=&quot;Azure rg_climate_2&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontStyle=2&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-44.5&quot; y=&quot;161&quot; width=&quot;108&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-6&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#fad9d5;align=right;strokeColor=#ae4132;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-168&quot; y=&quot;-40&quot; width=&quot;233&quot; height=&quot;184&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;align=right;strokeColor=#82b366;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-168&quot; y=&quot;-247&quot; width=&quot;233&quot; height=&quot;197&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;3F00DwmPNJ3ujyPM3rEv-1&quot; value=&quot;development&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontFamily=Lucida Console;glass=0;shadow=0;fillColor=default;&quot; parent=&quot;1&quot; vertex=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-148&quot; y=&quot;-209&quot; width=&quot;190&quot; height=&quot;50&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;3F00DwmPNJ3ujyPM3rEv-5&quot; value=&quot;git staging, commit and push&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontFamily=Lucida Console;&quot; parent=&quot;1&quot; vertex=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-148&quot; y=&quot;-114&quot; width=&quot;190&quot; height=&quot;50&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;3F00DwmPNJ3ujyPM3rEv-7&quot; style=&quot;edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;&quot; parent=&quot;1&quot; source=&quot;3F00DwmPNJ3ujyPM3rEv-1&quot; target=&quot;3F00DwmPNJ3ujyPM3rEv-1&quot; edge=&quot;1&quot;&gt;           &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;3F00DwmPNJ3ujyPM3rEv-8&quot; value=&quot;&amp;lt;div&amp;gt;&amp;lt;div&amp;gt;github&amp;lt;/div&amp;gt;build action&amp;lt;style type=&amp;quot;text/css&amp;quot;&amp;gt;p, li { white-space: pre-wrap; }hr { height: 1px; border-width: 0; }li.unchecked::marker { content: &amp;quot;\2610&amp;quot;; }li.checked::marker { content: &amp;quot;\2612&amp;quot;; }&amp;lt;/style&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontFamily=Lucida Console;&quot; parent=&quot;1&quot; vertex=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-148&quot; y=&quot;-5&quot; width=&quot;190&quot; height=&quot;50&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;3F00DwmPNJ3ujyPM3rEv-9&quot; value=&quot;&amp;lt;div&amp;gt;&amp;lt;div&amp;gt;github&amp;lt;/div&amp;gt;deploy action&amp;lt;style type=&amp;quot;text/css&amp;quot;&amp;gt;p, li { white-space: pre-wrap; }hr { height: 1px; border-width: 0; }li.unchecked::marker { content: &amp;quot;\2610&amp;quot;; }li.checked::marker { content: &amp;quot;\2612&amp;quot;; }&amp;lt;/style&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontFamily=Lucida Console;&quot; parent=&quot;1&quot; vertex=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-148&quot; y=&quot;83&quot; width=&quot;190&quot; height=&quot;52&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;3F00DwmPNJ3ujyPM3rEv-10&quot; value=&quot;&amp;lt;h1 align=&amp;quot;center&amp;quot; style=&amp;quot;margin-top: 0px;&amp;quot;&amp;gt;Deployment Overview&amp;lt;/h1&amp;gt;&amp;lt;p&amp;gt;&amp;lt;font style=&amp;quot;font-size: 15px;&amp;quot;&amp;gt;The phases of the deployment of repo &amp;lt;font face=&amp;quot;Courier New&amp;quot;&amp;gt;azclimate2&amp;lt;/font&amp;gt;&amp;lt;/font&amp;gt;&amp;lt;/p&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;&quot; parent=&quot;1&quot; vertex=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;90&quot; y=&quot;-209&quot; width=&quot;206&quot; height=&quot;120&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;3F00DwmPNJ3ujyPM3rEv-11&quot; value=&quot;&amp;lt;div&amp;gt;Azure deploy&amp;lt;/div&amp;gt;&amp;lt;div&amp;gt;actions&amp;lt;/div&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontFamily=Lucida Console;&quot; parent=&quot;1&quot; vertex=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-148&quot; y=&quot;208&quot; width=&quot;190&quot; height=&quot;50&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-4&quot; value=&quot;&quot; style=&quot;endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;3F00DwmPNJ3ujyPM3rEv-1&quot; target=&quot;3F00DwmPNJ3ujyPM3rEv-5&quot;&gt;           &lt;mxGeometry width=&quot;50&quot; height=&quot;50&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;             &lt;mxPoint x=&quot;-52&quot; y=&quot;-155&quot; as=&quot;sourcePoint&quot; /&gt;             &lt;mxPoint x=&quot;-52&quot; y=&quot;-114&quot; as=&quot;targetPoint&quot; /&gt;           &lt;/mxGeometry&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-5&quot; value=&quot;Local computer&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontStyle=2&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-74&quot; y=&quot;-245&quot; width=&quot;139&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-7&quot; value=&quot;&quot; style=&quot;endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;3F00DwmPNJ3ujyPM3rEv-8&quot; target=&quot;3F00DwmPNJ3ujyPM3rEv-9&quot;&gt;           &lt;mxGeometry width=&quot;50&quot; height=&quot;50&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;             &lt;mxPoint x=&quot;-51.92&quot; y=&quot;43&quot; as=&quot;sourcePoint&quot; /&gt;             &lt;mxPoint x=&quot;-56&quot; y=&quot;79&quot; as=&quot;targetPoint&quot; /&gt;           &lt;/mxGeometry&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-8&quot; value=&quot;Github repo&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontStyle=2&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;           &lt;mxGeometry x=&quot;-43&quot; y=&quot;-40&quot; width=&quot;108&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-9&quot; value=&quot;&quot; style=&quot;endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;3F00DwmPNJ3ujyPM3rEv-5&quot; target=&quot;3F00DwmPNJ3ujyPM3rEv-8&quot;&gt;           &lt;mxGeometry width=&quot;50&quot; height=&quot;50&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;             &lt;mxPoint x=&quot;-51&quot; y=&quot;-38&quot; as=&quot;sourcePoint&quot; /&gt;             &lt;mxPoint x=&quot;-53&quot; y=&quot;-8&quot; as=&quot;targetPoint&quot; /&gt;           &lt;/mxGeometry&gt;         &lt;/mxCell&gt;         &lt;mxCell id=&quot;phvcaYzo8vwZkd4L4rKw-12&quot; value=&quot;&quot; style=&quot;endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;3F00DwmPNJ3ujyPM3rEv-9&quot; target=&quot;3F00DwmPNJ3ujyPM3rEv-11&quot;&gt;           &lt;mxGeometry width=&quot;50&quot; height=&quot;50&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;             &lt;mxPoint x=&quot;-258&quot; y=&quot;148&quot; as=&quot;sourcePoint&quot; /&gt;             &lt;mxPoint x=&quot;-53&quot; y=&quot;182&quot; as=&quot;targetPoint&quot; /&gt;             &lt;Array as=&quot;points&quot; /&gt;           &lt;/mxGeometry&gt;         &lt;/mxCell&gt;       &lt;/root&gt;     &lt;/mxGraphModel&gt;   &lt;/diagram&gt; &lt;/mxfile&gt; "
    resource="https://app.diagrams.net/#HTomasKindahl%2Fazclimate2%2Fmain%2Fdeployment-chain.drawio.svg#%7B%22pageId%22%3A%227k7YKxGChHlq2GATxw8G%22%7D"
    id="svg202"
@@ -27,19 +27,26 @@
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
      inkscape:zoom="1.8259188"
-     inkscape:cx="440.6001"
-     inkscape:cy="130.61917"
+     inkscape:cx="393.50053"
+     inkscape:cy="143.76324"
      inkscape:window-width="2973"
      inkscape:window-height="2137"
-     inkscape:window-x="3768"
+     inkscape:window-x="2631"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg202" />
   <defs
      id="defs2" />
   <rect
-     x="0.040979419"
-     y="401.04099"
+     style="opacity:1;fill:#ffffff;fill-opacity:1;stroke-width:1.91938;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.3;stroke-dasharray:1.91938, 3.83878;stop-color:#000000"
+     id="rect1629"
+     width="558.21082"
+     height="543.86029"
+     x="-0.5"
+     y="-0.5" />
+  <rect
+     x="13.83166"
+     y="414.2601"
      width="272.95245"
      height="114.91804"
      fill="#e1d5e7"
@@ -48,8 +55,8 @@
      id="rect4"
      style="stroke-width:1.08196" />
   <rect
-     x="123.54767"
-     y="408"
+     x="137.33835"
+     y="421.21912"
      width="108"
      height="30"
      fill="none"
@@ -57,8 +64,8 @@
      pointer-events="all"
      id="rect10" />
   <text
-     x="192.88101"
-     y="426.1355"
+     x="206.67169"
+     y="439.35461"
      fill="light-dark(#000000, #ffffff)"
      font-family="Helvetica"
      font-size="17px"
@@ -66,8 +73,8 @@
      font-style="italic"
      id="text14">Azure rg_climate2</text>
   <rect
-     x="0.088305786"
-     y="207.04063"
+     x="13.878986"
+     y="220.25975"
      width="272.5325"
      height="183.91873"
      fill="#fad9d5"
@@ -76,8 +83,8 @@
      id="rect24"
      style="stroke-width:1.08127" />
   <rect
-     x="0.086640172"
-     y="0.038970765"
+     x="13.877321"
+     y="13.258082"
      width="270.84335"
      height="196.92206"
      fill="#d5e8d4"
@@ -86,8 +93,8 @@
      id="rect30"
      style="stroke-width:1.07794" />
   <rect
-     x="20.047668"
-     y="38"
+     x="33.838348"
+     y="51.219112"
      width="190"
      height="50"
      rx="7.5"
@@ -97,16 +104,16 @@
      pointer-events="all"
      id="rect36" />
   <text
-     x="115.04767"
-     y="68"
+     x="128.83835"
+     y="81.219109"
      fill="light-dark(#000000, #ffffff)"
      font-family="'Lucida Console'"
      font-size="16px"
      text-anchor="middle"
      id="text40">development</text>
   <rect
-     x="20.047668"
-     y="133"
+     x="33.838348"
+     y="146.21912"
      width="190"
      height="50"
      rx="7.5"
@@ -116,8 +123,8 @@
      pointer-events="all"
      id="rect50" />
   <text
-     x="115.0478"
-     y="152.99985"
+     x="128.83849"
+     y="166.21896"
      fill="light-dark(#000000, #ffffff)"
      font-family="'Lucida Console'"
      font-size="16px"
@@ -126,31 +133,31 @@
      style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1.1;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;stroke-width:0.999999"><tspan
        sodipodi:role="line"
        id="tspan329"
-       x="115.0478"
-       y="152.99985"
+       x="128.83849"
+       y="166.21896"
        style="stroke-width:0.999999">git staging,</tspan><tspan
        sodipodi:role="line"
        id="tspan331"
-       x="115.0478"
-       y="170.59985"
+       x="128.83849"
+       y="183.81897"
        style="stroke-width:0.999999">commit and push</tspan></text>
   <path
-     d="m 210.04767,50.5 q 0,0 0,4.63"
+     d="m 223.83835,63.719111 q 0,0 0,4.63"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="stroke"
      id="path64" />
   <path
-     d="m 210.04767,61.88 -4.5,-9 4.5,2.25 4.5,-2.25 z"
+     d="m 223.83835,75.099111 -4.5,-9 4.5,2.25 4.5,-2.25 z"
      fill="#000000"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="all"
      id="path66" />
   <rect
-     x="20.047668"
-     y="242"
+     x="33.838348"
+     y="255.21912"
      width="190"
      height="50"
      rx="7.5"
@@ -160,8 +167,8 @@
      pointer-events="all"
      id="rect72" />
   <text
-     x="115.04767"
-     y="262"
+     x="128.83835"
+     y="275.21912"
      fill="light-dark(#000000, #ffffff)"
      font-family="'Lucida Console'"
      font-size="16px"
@@ -170,15 +177,15 @@
      style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1.1;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"><tspan
        sodipodi:role="line"
        id="tspan373"
-       x="115.04767"
-       y="262">github</tspan><tspan
+       x="128.83835"
+       y="275.21912">github</tspan><tspan
        sodipodi:role="line"
        id="tspan375"
-       x="115.04767"
-       y="279.60001">build action</tspan></text>
+       x="128.83835"
+       y="292.81912">build action</tspan></text>
   <rect
-     x="20.047668"
-     y="330"
+     x="33.838348"
+     y="343.21912"
      width="190"
      height="52"
      rx="7.8000002"
@@ -188,8 +195,8 @@
      pointer-events="all"
      id="rect86" />
   <text
-     x="116.21253"
-     y="350.67249"
+     x="130.00322"
+     y="363.8916"
      fill="light-dark(#000000, #ffffff)"
      font-family="'Lucida Console'"
      font-size="16px"
@@ -198,15 +205,15 @@
      style="line-height:1.1"><tspan
        sodipodi:role="line"
        id="tspan605"
-       x="116.21253"
-       y="350.67249">github</tspan><tspan
+       x="130.00322"
+       y="363.8916">github</tspan><tspan
        sodipodi:role="line"
        id="tspan607"
-       x="116.21253"
-       y="368.27249">deploy action</tspan></text>
+       x="130.00322"
+       y="381.49161">deploy action</tspan></text>
   <rect
-     x="258.04767"
-     y="38"
+     x="271.83835"
+     y="51.219112"
      width="206"
      height="120"
      fill="none"
@@ -214,16 +221,18 @@
      pointer-events="all"
      id="rect100" />
   <text
-     x="278.28925"
-     y="27.119352"
+     x="292.07993"
+     y="40.338463"
      fill="light-dark(#000000, #ffffff)"
      font-family="Helvetica"
      font-size="12px"
      id="text104"
-     style="font-size:18px">Deployment Overview</text>
+     style="font-size:24px"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Helvetica;-inkscape-font-specification:'Helvetica Bold'"
+       id="tspan1530">Deployment Overview</tspan></text>
   <rect
-     x="20.047668"
-     y="455"
+     x="33.838348"
+     y="468.21912"
      width="190"
      height="50"
      rx="7.5"
@@ -233,30 +242,30 @@
      pointer-events="all"
      id="rect114" />
   <text
-     x="115.04767"
-     y="485"
+     x="128.83835"
+     y="498.21912"
      fill="light-dark(#000000, #ffffff)"
      font-family="'Lucida Console'"
      font-size="16px"
      text-anchor="middle"
      id="text118">Azure deployment</text>
   <path
-     d="m 115.04767,88 v 38.63"
+     d="m 128.83835,101.21911 v 38.63"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="stroke"
      id="path128" />
   <path
-     d="m 115.04767,131.88 -3.5,-7 3.5,1.75 3.5,-1.75 z"
+     d="m 128.83835,145.09911 -3.5,-7 3.5,1.75 3.5,-1.75 z"
      fill="#000000"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="all"
      id="path130" />
   <rect
-     x="94.047668"
-     y="2"
+     x="107.83835"
+     y="15.219111"
      width="139"
      height="30"
      fill="none"
@@ -264,8 +273,8 @@
      pointer-events="all"
      id="rect136" />
   <text
-     x="164.04767"
-     y="22"
+     x="177.83835"
+     y="35.219112"
      fill="light-dark(#000000, #ffffff)"
      font-family="Helvetica"
      font-size="17px"
@@ -273,22 +282,22 @@
      font-style="italic"
      id="text140">Local computer</text>
   <path
-     d="m 115.04767,292 v 31.63"
+     d="m 128.83835,305.21911 v 31.63"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="stroke"
      id="path150" />
   <path
-     d="m 115.04767,328.88 -3.5,-7 3.5,1.75 3.5,-1.75 z"
+     d="m 128.83835,342.09911 -3.5,-7 3.5,1.75 3.5,-1.75 z"
      fill="#000000"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="all"
      id="path152" />
   <rect
-     x="125.04767"
-     y="207"
+     x="138.83835"
+     y="220.21912"
      width="108"
      height="30"
      fill="none"
@@ -296,8 +305,8 @@
      pointer-events="all"
      id="rect158" />
   <text
-     x="179.04767"
-     y="227"
+     x="192.83835"
+     y="240.21912"
      fill="light-dark(#000000, #ffffff)"
      font-family="Helvetica"
      font-size="17px"
@@ -305,28 +314,28 @@
      font-style="italic"
      id="text162">Github repo</text>
   <path
-     d="m 115.04767,183 v 52.63"
+     d="m 128.83835,196.21911 v 52.63"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="stroke"
      id="path172" />
   <path
-     d="m 115.04767,240.88 -3.5,-7 3.5,1.75 3.5,-1.75 z"
+     d="m 128.83835,254.09911 -3.5,-7 3.5,1.75 3.5,-1.75 z"
      fill="#000000"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="all"
      id="path174" />
   <path
-     d="m 115.04767,382 v 66.63"
+     d="m 128.83835,395.21911 v 66.63"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="stroke"
      id="path180" />
   <path
-     d="m 115.04767,453.88 -3.5,-7 3.5,1.75 3.5,-1.75 z"
+     d="m 128.83835,467.09911 -3.5,-7 3.5,1.75 3.5,-1.75 z"
      fill="#000000"
      stroke="#000000"
      stroke-miterlimit="10"
@@ -334,7 +343,7 @@
      id="path182" />
   <switch
      id="switch200"
-     transform="translate(-1.9523306)">
+     transform="translate(11.83835,13.219111)">
     <g
        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
        id="g194" />
