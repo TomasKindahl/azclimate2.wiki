@@ -28,7 +28,7 @@
      showgrid="false"
      inkscape:zoom="1.8259188"
      inkscape:cx="440.6001"
-     inkscape:cy="262.05985"
+     inkscape:cy="130.61917"
      inkscape:window-width="2973"
      inkscape:window-height="2137"
      inkscape:window-x="3768"
@@ -167,7 +167,7 @@
      font-size="16px"
      text-anchor="middle"
      id="text76"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"><tspan
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1.1;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"><tspan
        sodipodi:role="line"
        id="tspan373"
        x="115.04767"
@@ -175,7 +175,7 @@
        sodipodi:role="line"
        id="tspan375"
        x="115.04767"
-       y="282">build action</tspan></text>
+       y="279.60001">build action</tspan></text>
   <rect
      x="20.047668"
      y="330"
@@ -194,7 +194,8 @@
      font-family="'Lucida Console'"
      font-size="16px"
      text-anchor="middle"
-     id="text90"><tspan
+     id="text90"
+     style="line-height:1.1"><tspan
        sodipodi:role="line"
        id="tspan605"
        x="116.21253"
@@ -202,7 +203,7 @@
        sodipodi:role="line"
        id="tspan607"
        x="116.21253"
-       y="370.67249">deploy action</tspan></text>
+       y="368.27249">deploy action</tspan></text>
   <rect
      x="258.04767"
      y="38"

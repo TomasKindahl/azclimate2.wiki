@@ -8,8 +8,6 @@ simulation module.
 **azclimate2** is a module simulating a
 climate registration hub in the 
 
-[TOC]
-
 ![deployment-chain.drawio.svg](deployment-chain.drawio.svg)
 
 ## Development
